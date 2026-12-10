@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Ebuka Emmanuel — Software Engineer",
+      "hasCanvas": false,
+      "bodyTextLen": 3677,
+      "bodyTextHash": "1efcc284348f5e9770c467daa4aee0d8bbc9bafb6273a01acb05215724998aba",
+      "bodyTextPrefix": "Ebuka Work Experience Skills Contact Hire me Lagos, Nigeria · Ba",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Ebuka Emmanuel — Software Engineer",
+      "hasCanvas": false,
+      "bodyTextLen": 3581,
+      "bodyTextHash": "12520e44abe5e5163158c5a1f9cdd2e8930f2a8591f6a3a9cf26d7b52b07e2f9",
+      "bodyTextPrefix": "Ebuka Lagos, Nigeria · Backend Software Engineer Systems that st",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
