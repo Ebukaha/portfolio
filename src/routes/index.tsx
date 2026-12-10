@@ -20,6 +20,8 @@ const nav = [
   { href: "#contact", label: "Contact" },
 ];
 
+const RESUME_HREF = "/Eze_Ebuka_cv.pdf";
+
 function Home() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<Project | null>(null);
@@ -91,16 +93,17 @@ function Home() {
           <p className="mt-6 max-w-2xl text-lg text-muted">{profile.summary}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href="#work"
+              href={RESUME_HREF}
+              download="Eze_Ebuka_Emmanuel_CV.pdf"
               className="rounded-full bg-ink px-5 py-3 text-sm text-paper"
             >
-              Selected work
+              Download resume
             </a>
             <a
-              href={`mailto:${profile.email}`}
+              href="#work"
               className="rounded-full border border-line bg-paper-deep px-5 py-3 text-sm"
             >
-              {profile.email}
+              View projects
             </a>
           </div>
           <dl className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-4">
