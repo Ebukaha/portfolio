@@ -40,7 +40,7 @@ function Home() {
       <header className="sticky top-0 z-30 border-b border-line bg-paper/90 backdrop-blur">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-3">
           <a href="#top" className="font-serif text-lg tracking-tight">
-            Ebuka
+            {profile.name}
           </a>
           <nav className="hidden gap-7 text-sm text-muted md:flex">
             {nav.map((item) => (
