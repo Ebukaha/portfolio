@@ -1,58 +1,78 @@
 %PDF-1.4
-%xxxx ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
->>
+<< /Length 3253 >>
+stream
+BT /F2 16 Tf 50 770 Td (EZE EBUKA EMMANUEL) Tj ET
+BT /F1 10 Tf 50 746 Td (SOFTWARE ENGINEER) Tj ET
+BT /F1 8 Tf 50 732 Td (Lagos, Nigeria | +234 701 414 8472 | wonderfulebuka@gmail.com) Tj ET
+BT /F1 8 Tf 50 718 Td (linkedin.com/in/ebuka-eze | github.com/ebukaha | hub.docker.com/u/ebukaha) Tj ET
+BT /F1 8 Tf 50 704 Td () Tj ET
+BT /F2 8 Tf 50 690 Td (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 8 Tf 50 676 Td (Backend Software Engineer who designs, containerizes and deploys scalable) Tj ET
+BT /F1 8 Tf 50 662 Td (server-side applications in Java and Spring Boot. Builds secure REST APIs and) Tj ET
+BT /F1 8 Tf 50 648 Td (microservice components over PostgreSQL; ships via Docker, Kubernetes and) Tj ET
+BT /F1 8 Tf 50 634 Td (GitHub Actions. Oracle- and CompTIA-certified. Open to backend/DevOps roles.) Tj ET
+BT /F1 8 Tf 50 620 Td () Tj ET
+BT /F2 8 Tf 50 606 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 8 Tf 50 592 Td (Languages: Java, JavaScript, SQL, Dart, HTML, CSS) Tj ET
+BT /F1 8 Tf 50 578 Td (Frameworks: Spring Boot, Spring Security, Spring Batch, Node.js, Express, Flutter) Tj ET
+BT /F1 8 Tf 50 564 Td (Databases: PostgreSQL, MySQL, MongoDB, NeonDB) Tj ET
+BT /F1 8 Tf 50 550 Td (DevOps: Docker, Compose, Kubernetes, GitHub Actions, AWS, Linux, Git) Tj ET
+BT /F1 8 Tf 50 536 Td (Architecture: REST, Microservices, API Gateway, Kafka, JWT, Load Balancing) Tj ET
+BT /F1 8 Tf 50 522 Td () Tj ET
+BT /F2 8 Tf 50 508 Td (EXPERIENCE) Tj ET
+BT /F1 8 Tf 50 494 Td (Software Engineer | Syssoft Consultants | Lagos | 04/2026 - Present) Tj ET
+BT /F1 8 Tf 50 480 Td (- Batch migration of paper financial records into church management system) Tj ET
+BT /F1 8 Tf 50 466 Td (- Verification/reconciliation of historical transactions; testing and onboarding) Tj ET
+BT /F1 8 Tf 50 452 Td () Tj ET
+BT /F1 8 Tf 50 438 Td (Backend Software Engineer | Freelance | Lagos | 09/2025 - 12/2025) Tj ET
+BT /F1 8 Tf 50 424 Td (- Spring Boot and Node.js microservices: API gateway, auth, load balancing) Tj ET
+BT /F1 8 Tf 50 410 Td (- Docker/Compose environments; Kubernetes Deployments and Services) Tj ET
+BT /F1 8 Tf 50 396 Td (- GitHub Actions CI/CD with AWS; images published to Docker Hub) Tj ET
+BT /F1 8 Tf 50 382 Td () Tj ET
+BT /F1 8 Tf 50 368 Td (Software Engineer Intern | Bluechip Technologies | Lagos | 01/2024 - 06/2024) Tj ET
+BT /F1 8 Tf 50 354 Td (- Java/Spring Boot enterprise apps; Kafka, auth, service discovery) Tj ET
+BT /F1 8 Tf 50 340 Td (- Technical docs, code reviews, Agile ceremonies) Tj ET
+BT /F1 8 Tf 50 326 Td () Tj ET
+BT /F2 8 Tf 50 312 Td (EDUCATION) Tj ET
+BT /F1 8 Tf 50 298 Td (B.Sc. Software Engineering | Babcock University | 2021 - 2025) Tj ET
+BT /F1 8 Tf 50 284 Td () Tj ET
+BT /F2 8 Tf 50 270 Td (PROJECTS) Tj ET
+BT /F1 8 Tf 50 256 Td (Attendance Monitoring System | Java, Spring Boot, PostgreSQL, Docker, GHA) Tj ET
+BT /F1 8 Tf 50 242 Td (Plagiarism Index Estimator | Spring Batch, PostgreSQL, Bootstrap) Tj ET
+BT /F1 8 Tf 50 228 Td (User Management System | Spring Security, PostgreSQL, JWT) Tj ET
+BT /F1 8 Tf 50 214 Td () Tj ET
+BT /F2 8 Tf 50 200 Td (CERTIFICATIONS) Tj ET
+BT /F1 8 Tf 50 186 Td (Oracle OCA & OCP Java SE 8 | Oracle DB 12c Fundamentals) Tj ET
+BT /F1 8 Tf 50 172 Td (CompTIA A+ | Fundamentals of Computer Security | EF SET C1 Advanced) Tj ET
+endstream
 endobj
 5 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 6 0 obj
-<<
-/Contents 11 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
-7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
-endobj
-8 0 obj
-<<
-/Author (\(anonymous\)) /CreationDate (D:20261210111355+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261210111355+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
->>
-endobj
-9 0 obj
-<<
-/Count 2 /Kids [ 5 0 R 6 0 R ] /Type /Pages
->>
-endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003555 00000 n 
+0000003625 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3700
+%%EOF
